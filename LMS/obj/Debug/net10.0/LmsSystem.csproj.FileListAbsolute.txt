@@ -1,0 +1,15 @@
+/home/henak/Desktop/Lab1CSharp/Lab1-Lms/LMS/bin/Debug/net10.0/LmsSystem
+/home/henak/Desktop/Lab1CSharp/Lab1-Lms/LMS/bin/Debug/net10.0/LmsSystem.deps.json
+/home/henak/Desktop/Lab1CSharp/Lab1-Lms/LMS/bin/Debug/net10.0/LmsSystem.runtimeconfig.json
+/home/henak/Desktop/Lab1CSharp/Lab1-Lms/LMS/bin/Debug/net10.0/LmsSystem.dll
+/home/henak/Desktop/Lab1CSharp/Lab1-Lms/LMS/bin/Debug/net10.0/LmsSystem.pdb
+/home/henak/Desktop/Lab1CSharp/Lab1-Lms/LMS/obj/Debug/net10.0/LmsSystem.GeneratedMSBuildEditorConfig.editorconfig
+/home/henak/Desktop/Lab1CSharp/Lab1-Lms/LMS/obj/Debug/net10.0/LmsSystem.AssemblyInfoInputs.cache
+/home/henak/Desktop/Lab1CSharp/Lab1-Lms/LMS/obj/Debug/net10.0/LmsSystem.AssemblyInfo.cs
+/home/henak/Desktop/Lab1CSharp/Lab1-Lms/LMS/obj/Debug/net10.0/LmsSystem.csproj.CoreCompileInputs.cache
+/home/henak/Desktop/Lab1CSharp/Lab1-Lms/LMS/obj/Debug/net10.0/LmsSystem.sourcelink.json
+/home/henak/Desktop/Lab1CSharp/Lab1-Lms/LMS/obj/Debug/net10.0/LmsSystem.dll
+/home/henak/Desktop/Lab1CSharp/Lab1-Lms/LMS/obj/Debug/net10.0/refint/LmsSystem.dll
+/home/henak/Desktop/Lab1CSharp/Lab1-Lms/LMS/obj/Debug/net10.0/LmsSystem.pdb
+/home/henak/Desktop/Lab1CSharp/Lab1-Lms/LMS/obj/Debug/net10.0/LmsSystem.genruntimeconfig.cache
+/home/henak/Desktop/Lab1CSharp/Lab1-Lms/LMS/obj/Debug/net10.0/ref/LmsSystem.dll

@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "yNVQfc31/FA=",
+  "dgSpecHash": "l9YPNk1D+gs=",
   "success": true,
-  "projectFilePath": "/Users/bahaahmedov/UniversityLabs/C#_Lab1/LMS/LmsSystem.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "/home/henak/Desktop/Lab1CSharp/Lab1-Lms/LMS/LmsSystem.csproj",
+  "expectedPackageFiles": [
+    "/home/henak/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.0/microsoft.aspnetcore.app.ref.10.0.0.nupkg.sha512"
+  ],
   "logs": []
 }
